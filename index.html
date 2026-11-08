@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <title>失智症與神經退化疾病＋腦血管疾病與中樞神經退化疾病的預防</title>
 <link rel="stylesheet" href="fonts.css?v=5bea1193">
-<link rel="stylesheet" href="deck.css?v=1a39706c">
+<link rel="stylesheet" href="deck.css?v=23654fe6">
 <style id="k-neuro">
 /* ==========================================================================
    失智症與神經退化疾病＋腦血管疾病與中樞神經退化疾病的預防 (2026)
@@ -693,6 +693,33 @@ table.k-tbl td {
   padding: 22px 18px;
   box-shadow: 0 8px 24px rgba(20, 38, 58, 0.06);
 }
+
+/* 手機重排模式（2026-11-08）：本案頁首、頁尾、封面、章節頁；.k-abs 方塊由 deck.js 末段 reflow_abs 改成文件流 */
+body.k-reflow .k-slide{width:auto;overflow:visible}
+body.k-reflow .k-slide>.k-eyebrow,body.k-reflow .k-slide>.k-head,body.k-reflow .k-slide>.k-hdr-line,
+body.k-reflow .k-slide>.k-lead-line,body.k-reflow .k-slide>.k-cite{position:static;width:auto;max-width:100%;height:auto}
+body.k-reflow .k-eyebrow{margin-bottom:10px;font-size:22px;align-items:flex-start}
+body.k-reflow .k-head h2{white-space:normal;max-width:100%;font-size:46px}
+body.k-reflow .k-hdr-line{margin:14px 0 10px}
+body.k-reflow .k-lead-line{font-size:27px;margin-bottom:22px}
+body.k-reflow .k-cite{white-space:normal;margin-top:26px;font-size:21px}
+body.k-reflow .k-svg-layer{display:none}
+body.k-reflow .k-nav{position:static;max-width:none;height:auto;flex-wrap:wrap;margin:0 0 14px;justify-content:flex-start}
+body.k-reflow .k-nav button{font-size:22px}
+body.k-reflow .k-rf-root{margin-top:8px}
+body.k-reflow .k-rf .k-txt,body.k-reflow .k-rf .k-node{overflow-wrap:anywhere}
+/* 封面與章節頁：左右兩塊改上下排（橫放維持左右） */
+body.k-reflow .k-s1-wrap,body.k-reflow .k-div-wrap{width:auto;height:auto;flex-direction:column}
+body.k-reflow .k-s1-left,body.k-reflow .k-div-left{flex:0 0 auto;height:auto;padding:50px 34px 30px}
+body.k-reflow .k-s1-right,body.k-reflow .k-div-right{flex:0 0 auto;padding:20px 34px 40px}
+body.k-reflow.k-land .k-s1-wrap,body.k-reflow.k-land .k-div-wrap{flex-direction:row}
+body.k-reflow.k-land .k-s1-left,body.k-reflow.k-land .k-div-left{flex:0 0 46%}
+body.k-reflow.k-land .k-s1-right,body.k-reflow.k-land .k-div-right{flex:1 1 0;min-width:0}
+body.k-reflow .k-s1-circles{flex-wrap:wrap;justify-content:center;gap:16px}
+body.k-reflow .k-s1-circle{width:300px;height:300px}
+body.k-reflow .k-slide:has(.k-s1-wrap),body.k-reflow .k-slide:has(.k-div-wrap){padding:0 0 170px}
+body.k-reflow .k-rf :not(.k-shot-frame)>img{max-width:100%!important;height:auto!important}
+body.k-reflow .k-rf .k-shot-frame{max-width:100%;overflow:hidden}
 </style>
 </head>
 <body>
@@ -4240,7 +4267,7 @@ table.k-tbl td {
       <button class="go sage" id="kgo-auto">開始自動播放</button>
     </div>
   </div>
-  <p class="kb">版本 20261103-8382｜自動播放中：空白鍵 暫停／繼續｜← → 上一句／下一句｜S 字幕｜M 配樂｜移動滑鼠叫出控制列，「選單」回到這裡</p>
+  <p class="kb">版本 20261108-e6aa｜自動播放中：空白鍵 暫停／繼續｜← → 上一句／下一句｜S 字幕｜M 配樂｜移動滑鼠叫出控制列，「選單」回到這裡</p>
 </div></div>
 
 <!-- 控制列 -->
@@ -4266,6 +4293,6 @@ table.k-tbl td {
 <audio id="k-voice" preload="auto"></audio>
 <audio id="k-bgm" preload="auto" loop></audio>
 <script src="beats.js?v=bf6d6777"></script>
-<script src="deck.js?v=2153d9d1"></script>
+<script src="deck.js?v=ef86a803"></script>
 </body>
 </html>
